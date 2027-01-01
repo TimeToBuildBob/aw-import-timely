@@ -1,5 +1,7 @@
 # aw-import-timely
 
+> **This importer does not work.** It expects a different format from the one Timely's API documents, so it finds no time entries, and nobody has tried it with a real Timely account.
+
 Import [Timely](https://www.timely.com/) time entries into [ActivityWatch](https://activitywatch.net).
 
 Timely is a time tracking tool with automatic time capture (Memory/AutoSheet) and manual
